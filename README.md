@@ -1,5 +1,11 @@
 # Laravel Inertia Block Editor
 
+![PHP](https://img.shields.io/badge/PHP-%5E8.2-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-React-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-React_UI-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
 Reusable Laravel package for building a block editor with Inertia.js and React. It provides the backend storage layer, validation rules, services, and publishable React components needed to add a nested block editor to Laravel applications.
 
 ## Features
@@ -352,3 +358,15 @@ resources/js/vendor/inertia-block-editor/editor/blocks/registry.ts
 ```
 
 Register the new block component so it can be rendered and edited.
+
+---
+
+## Related Ecosystem
+
+- [laravel-cms-starter-pack](https://github.com/jamalapriadi/laravel-cms-starter-pack) — Full Laravel 13 CMS Starter Pack powered by Inertia + React
+- [laravel-dynamic-content-builder](https://github.com/jamalapriadi/laravel-dynamic-content-builder) — Dynamic content types & custom fields builder for Laravel
+- [astro-block-cms](https://github.com/jamalapriadi/astro-block-cms) — Astro integration & JSON block renderer for headless CMS APIs
+
+## License
+
+This package is open-sourced under the [MIT License](LICENSE).
