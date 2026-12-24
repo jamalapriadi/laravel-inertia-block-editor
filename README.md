@@ -1,5 +1,7 @@
 # Laravel Inertia Block Editor
 
+[![CI](https://github.com/jamalapriadi/laravel-inertia-block-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/jamalapriadi/laravel-inertia-block-editor/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jamalapriadi/laravel-inertia-block-editor?style=flat-square)](https://github.com/jamalapriadi/laravel-inertia-block-editor/releases)
 ![PHP](https://img.shields.io/badge/PHP-%5E8.2-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-React-9553E9?style=flat-square&logo=inertia&logoColor=white)
